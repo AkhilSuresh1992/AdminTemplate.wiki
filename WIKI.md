@@ -1,0 +1,2 @@
+Welcome to the AdminTemplate wiki!
+A Capstone Customer might want to use private repository instead of public repository because if the repository is public anyone can view it edit it and make comments of it and can be a threat to the privacy of the project. The customer might want their projects and its content to be protected from third parties. So they suggest for private repository. In private repository, only the people who is given access to the repository by its owner can view and edit it or download it.
